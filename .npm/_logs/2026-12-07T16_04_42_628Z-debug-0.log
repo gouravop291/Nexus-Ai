@@ -1,0 +1,20 @@
+0 verbose cli /data/data/com.termux/files/usr/bin/node /data/data/com.termux/files/usr/lib/node_modules/npm/bin/npm-cli.js
+1 info using npm@12.2.3
+2 info using node@v24.23.0
+3 silly config load:file:/data/data/com.termux/files/usr/lib/node_modules/npm/npmrc
+4 silly config load:file:/data/data/com.termux/files/home/.npmrc
+5 silly config load:file:/data/data/com.termux/files/usr/etc/npmrc
+6 verbose title npm exec tsc --noEmit
+7 verbose argv "exec" "--" "tsc" "--noEmit"
+8 verbose logfile logs-max:10 dir:/data/data/com.termux/files/home/.npm/_logs/2026-12-07T16_04_42_628Z-
+9 verbose logfile /data/data/com.termux/files/home/.npm/_logs/2026-12-07T16_04_42_628Z-debug-0.log
+10 silly logfile start cleaning logs, removing 1 files
+11 silly logfile done cleaning log files
+12 notice run priyanka-ai-study-portal@1.0.0 npx
+13 notice run 'tsc' --noEmit
+14 verbose cwd /data/data/com.termux/files/home
+15 verbose os Linux 5.4.242-32179049-abG990EXXSOHZH4
+16 verbose node v24.23.0
+17 verbose npm  v12.2.3
+18 verbose exit 0
+19 info ok

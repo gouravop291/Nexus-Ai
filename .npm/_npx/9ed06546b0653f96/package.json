@@ -1,0 +1,10 @@
+{
+  "dependencies": {
+    "vite": "^8.4.1"
+  },
+  "_npx": {
+    "packages": [
+      "vite"
+    ]
+  }
+}
