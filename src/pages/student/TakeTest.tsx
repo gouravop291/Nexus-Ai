@@ -130,8 +130,6 @@ export function TakeTest() {
         } else if (question.type === 'subjective' && question.rubric) {
           // AI grade subjective
           const result = await gradeAnswer({
-            provider: 'claude',
-            prompt: '', // Will be built in the service
             rubric: question.rubric,
             studentAnswer,
             maxMarks: question.maxMarks,

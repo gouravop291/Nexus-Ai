@@ -1,17 +1,12 @@
 // Vercel Serverless Function: /api/ai
-// This runs on the server - API keys are NEVER exposed to the client
-// Configure CLAUDE_API_KEY and FREELLM_API_KEY in Vercel Environment Variables
+// This runs on the server - API keys are NEVER exposed to the client.
+// Configure FREELLM_API_KEY and FREELLM_API_URL in Vercel Environment Variables.
 
 import type { VercelRequest, VercelResponse } from '@vercel/node';
 import type { AIGradeRequest, AIGradeResponse } from '../src/types';
 
-const CLAUDE_API_KEY = process.env.CLAUDE_API_KEY;
-const FREELLM_API_KEY = process.env.FREELLM_API_KEY;
-const CLAUDE_MODEL = process.env.CLAUDE_MODEL || 'claude-3-5-sonnet-20241022';
+// Optional override for the model; falls back to a sensible default when unset.
 const FREELLM_MODEL = process.env.FREELLM_MODEL || 'gpt-3.5-turbo';
-
-const CLAUDE_API_URL = 'https://api.anthropic.com/v1/messages';
-const FREELLM_API_URL = process.env.FREELLM_API_URL || 'https://api.openai.com/v1/chat/completions';
 
 interface GradePromptParams {
   questionText: string;
@@ -50,96 +45,52 @@ RESPOND IN THIS EXACT JSON FORMAT (no extra text):
 }`;
 }
 
-async function callClaude(prompt: string, maxMarks: number): Promise<AIGradeResponse> {
-  if (!CLAUDE_API_KEY) {
-    return { success: false, marksAwarded: 0, feedback: '', improvementTips: '', error: 'CLAUDE_API_KEY not configured' };
-  }
+async function gradeWithFreellm(
+  prompt: string,
+  maxMarks: number
+): Promise<AIGradeResponse> {
+  const apiKey = process.env.FREELLM_API_KEY;
+  const apiUrl = process.env.FREELLM_API_URL;
 
-  try {
-    const response = await fetch(CLAUDE_API_URL, {
-      method: 'POST',
-      headers: {
-        'Content-Type': 'application/json',
-        'x-api-key': CLAUDE_API_KEY,
-        'anthropic-version': '2023-06-01',
-      },
-      body: JSON.stringify({
-        model: CLAUDE_MODEL,
-        max_tokens: 1000,
-        temperature: 0.3,
-        system: 'You are a fair and constructive teacher grading student answers. Always respond with valid JSON only.',
-        messages: [{ role: 'user', content: prompt }],
-      }),
-    });
-
-    if (!response.ok) {
-      const errorText = await response.text();
-      throw new Error(`Claude API error: ${response.status} ${errorText}`);
-    }
-
-    const data = await response.json();
-    const content = data.content?.[0]?.text?.trim();
-
-    if (!content) {
-      throw new Error('Empty response from Claude');
-    }
-
-    // Parse JSON from response
-    let parsed: { marksAwarded: number; feedback: string; improvementTips: string };
-    try {
-      parsed = JSON.parse(content);
-    } catch {
-      // Try to extract JSON if wrapped in markdown
-      const jsonMatch = content.match(/\{[\s\S]*\}/);
-      if (jsonMatch) {
-        parsed = JSON.parse(jsonMatch[0]);
-      } else {
-        throw new Error('Invalid JSON response from Claude');
-      }
-    }
-
-    // Validate marks
-    const marksAwarded = Math.max(0, Math.min(maxMarks, Math.round(parsed.marksAwarded)));
-
-    return {
-      success: true,
-      marksAwarded,
-      feedback: parsed.feedback || 'Answer evaluated.',
-      improvementTips: parsed.improvementTips || 'Review the model answer for improvements.',
-    };
-  } catch (error) {
-    console.error('Claude grading error:', error);
+  if (!apiKey) {
     return {
       success: false,
       marksAwarded: 0,
       feedback: '',
       improvementTips: '',
-      error: error instanceof Error ? error.message : 'Unknown error',
+      error: 'FREELLM_API_KEY is not configured. Set it in the server environment variables.',
     };
   }
-}
 
-async function callFreellm(prompt: string, maxMarks: number): Promise<AIGradeResponse> {
-  if (!FREELLM_API_KEY) {
-    return { success: false, marksAwarded: 0, feedback: '', improvementTips: '', error: 'FREELLM_API_KEY not configured' };
+  if (!apiUrl) {
+    return {
+      success: false,
+      marksAwarded: 0,
+      feedback: '',
+      improvementTips: '',
+      error: 'FREELLM_API_URL is not configured. Set it in the server environment variables.',
+    };
   }
 
   try {
-    const response = await fetch(FREELLM_API_URL, {
+    const response = await fetch(apiUrl, {
       method: 'POST',
       headers: {
         'Content-Type': 'application/json',
-        'Authorization': `Bearer ${FREELLM_API_KEY}`,
+        'Authorization': `Bearer ${apiKey}`,
       },
       body: JSON.stringify({
         model: FREELLM_MODEL,
         messages: [
-          { role: 'system', content: 'You are a fair and constructive teacher grading student answers. Always respond with valid JSON only.' },
+          {
+            role: 'system',
+            content:
+              'You are a fair and constructive teacher grading student answers. Always respond with valid JSON only.',
+          },
           { role: 'user', content: prompt },
         ],
         temperature: 0.3,
         max_tokens: 1000,
-        response_format: { type: 'json_object' },
       }),
     });
 
@@ -149,7 +100,7 @@ async function callFreellm(prompt: string, maxMarks: number): Promise<AIGradeRes
     }
 
     const data = await response.json();
-    const content = data.choices?.[0]?.message?.content?.trim();
+    const content: string | undefined = data.choices?.[0]?.message?.content?.trim();
 
     if (!content) {
       throw new Error('Empty response from FreeLLM');
@@ -159,9 +110,16 @@ async function callFreellm(prompt: string, maxMarks: number): Promise<AIGradeRes
     try {
       parsed = JSON.parse(content);
     } catch {
-      throw new Error('Invalid JSON response from FreeLLM');
+      // Try to extract JSON if wrapped in markdown
+      const jsonMatch = content.match(/\{[\s\S]*\}/);
+      if (jsonMatch) {
+        parsed = JSON.parse(jsonMatch[0]);
+      } else {
+        throw new Error('Invalid JSON response from FreeLLM');
+      }
     }
 
+    // Validate marks
     const marksAwarded = Math.max(0, Math.min(maxMarks, Math.round(parsed.marksAwarded)));
 
     return {
@@ -197,27 +155,16 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
   }
 
   try {
-    const { provider, prompt, rubric, studentAnswer, maxMarks, questionText } = req.body as AIGradeRequest;
+    const { rubric, studentAnswer, maxMarks, questionText } = req.body as AIGradeRequest;
 
     // Validate required fields
-    if (!provider || !prompt || !rubric || !studentAnswer || maxMarks === undefined || !questionText) {
+    if (!rubric || !studentAnswer || maxMarks === undefined || !questionText) {
       return res.status(400).json({
         success: false,
         marksAwarded: 0,
         feedback: '',
         improvementTips: '',
-        error: 'Missing required fields: provider, prompt, rubric, studentAnswer, maxMarks, questionText',
-      });
-    }
-
-    // Validate provider
-    if (provider !== 'claude' && provider !== 'freellm') {
-      return res.status(400).json({
-        success: false,
-        marksAwarded: 0,
-        feedback: '',
-        improvementTips: '',
-        error: 'Invalid provider. Must be "claude" or "freellm"',
+        error: 'Missing required fields: rubric, studentAnswer, maxMarks, questionText',
       });
     }
 
@@ -232,13 +179,8 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
       });
     }
 
-    // Call appropriate provider
-    let result: AIGradeResponse;
-    if (provider === 'claude') {
-      result = await callClaude(prompt, maxMarks);
-    } else {
-      result = await callFreellm(prompt, maxMarks);
-    }
+    const prompt = buildGradingPrompt({ questionText, rubric, studentAnswer, maxMarks });
+    const result = await gradeWithFreellm(prompt, maxMarks);
 
     return res.status(200).json(result);
   } catch (error) {

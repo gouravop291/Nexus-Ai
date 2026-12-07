@@ -1,5 +1,5 @@
 {
-  "numStartups": 10,
+  "numStartups": 11,
   "tipsHistory": {
     "new-user-warmup": 8,
     "plan-mode-for-complex-tasks": 8,
@@ -25,11 +25,13 @@
     "loop-command-nudge": 10,
     "custom-agents": 6,
     "agent-flag": 7,
-    "feedback-command": 7
+    "feedback-command": 7,
+    "permissions": 11,
+    "rename-conversation": 11,
+    "custom-commands": 11
   },
   "promptQueueUseCount": 1,
   "btwUseCount": 2,
-  "showExpandedTodos": true,
   "cachedGrowthBookFeatures": {
     "bot_protected_tengu_compressed_zephyr": true,
     "bot_protected_tengu_ethereal_honey": "all_shell",
@@ -2373,7 +2375,7 @@
       "hasClaudeMdExternalIncludesApproved": false,
       "hasClaudeMdExternalIncludesWarningShown": false,
       "exampleFiles": [],
-      "lastGracefulShutdown": true,
+      "lastGracefulShutdown": false,
       "lastCost": 52.606294,
       "lastAPIDuration": 2221653,
       "lastAPIDurationWithoutRetries": 1912649,
@@ -2503,6 +2505,9 @@
     ],
     "tashfeenahmed/freellmapi": [
       "/data/data/com.termux/files/home/freellmapi"
+    ],
+    "gouravop291/nexus-ai": [
+      "/data/data/com.termux/files/home"
     ]
   },
   "showSpinnerTree": false

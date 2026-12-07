@@ -88,15 +88,7 @@ export interface Teacher {
   createdAt: string;
 }
 
-export interface AIProvider {
-  id: 'claude' | 'freellm';
-  name: string;
-  model: string;
-}
-
 export interface AIGradeRequest {
-  provider: 'claude' | 'freellm';
-  prompt: string;
   rubric: string;
   studentAnswer: string;
   maxMarks: number;
