@@ -24,10 +24,5 @@
         { "key": "Access-Control-Allow-Headers", "value": "X-CSRF-Token, X-Requested-With, Accept, Accept-Version, Content-Length, Content-MD5, Content-Type, Date, X-Api-Version" }
       ]
     }
-  ],
-  "env": {
-    "FREELLM_API_KEY": "@freellm_api_key",
-    "FREELLM_API_URL": "https://api.openai.com/v1/chat/completions",
-    "FREELLM_MODEL": "gpt-3.5-turbo"
-  }
+  ]
 }
