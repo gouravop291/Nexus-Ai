@@ -1,0 +1,145 @@
+{
+  "skills": {
+    "fingerprint-angular": {
+      "commit": "927ed2b6e2b0e255b8c594bc612b34c6a0903932",
+      "computedHash": "8a0f8cf38e44f7f3d9e3094ed3f447f74b25d45ca80d54587d1261ccd7aee667",
+      "skillPath": "skills/fingerprint-angular/SKILL.md",
+      "source": "fingerprintjs/skills",
+      "sourceType": "github"
+    },
+    "fingerprint-device-account-binding": {
+      "commit": "927ed2b6e2b0e255b8c594bc612b34c6a0903932",
+      "computedHash": "98db3cab73238825cb114dc80be2f28c09ea3aaf18ed31cbe186e356b36a6723",
+      "skillPath": "skills/fingerprint-device-account-binding/SKILL.md",
+      "source": "fingerprintjs/skills",
+      "sourceType": "github"
+    },
+    "fingerprint-get-started": {
+      "commit": "927ed2b6e2b0e255b8c594bc612b34c6a0903932",
+      "computedHash": "77c0541af8867fccf58f3c1869528391943897f2de3600fab23aed47147fc149",
+      "skillPath": "skills/fingerprint-get-started/SKILL.md",
+      "source": "fingerprintjs/skills",
+      "sourceType": "github"
+    },
+    "fingerprint-javascript": {
+      "commit": "927ed2b6e2b0e255b8c594bc612b34c6a0903932",
+      "computedHash": "a75d2b90b4348ab662782e4af1719458b6cb35b0df2a336027f7d3d06c868fe4",
+      "skillPath": "skills/fingerprint-javascript/SKILL.md",
+      "source": "fingerprintjs/skills",
+      "sourceType": "github"
+    },
+    "fingerprint-nextjs": {
+      "commit": "927ed2b6e2b0e255b8c594bc612b34c6a0903932",
+      "computedHash": "2820ada92812907ed32d55d2928b27a69def49ec61807a042301356433f6097f",
+      "skillPath": "skills/fingerprint-nextjs/SKILL.md",
+      "source": "fingerprintjs/skills",
+      "sourceType": "github"
+    },
+    "fingerprint-node": {
+      "commit": "927ed2b6e2b0e255b8c594bc612b34c6a0903932",
+      "computedHash": "3a6a0226ae1fed4eef7a754854368c80f635c98468d21eb20d2dea57a6395e09",
+      "skillPath": "skills/fingerprint-node/SKILL.md",
+      "source": "fingerprintjs/skills",
+      "sourceType": "github"
+    },
+    "fingerprint-one-per-device": {
+      "commit": "927ed2b6e2b0e255b8c594bc612b34c6a0903932",
+      "computedHash": "a2859e9b20b51dd19ff39b1c851ec35d053d959ca018ddcacd46d3f35e42d7c0",
+      "skillPath": "skills/fingerprint-one-per-device/SKILL.md",
+      "source": "fingerprintjs/skills",
+      "sourceType": "github"
+    },
+    "fingerprint-protect-action": {
+      "commit": "927ed2b6e2b0e255b8c594bc612b34c6a0903932",
+      "computedHash": "e5c79818eb61e48e3f3e0c20467043fbf5f9195615ce3be7f40fa3e1fd844c54",
+      "skillPath": "skills/fingerprint-protect-action/SKILL.md",
+      "source": "fingerprintjs/skills",
+      "sourceType": "github"
+    },
+    "fingerprint-proxy-integration": {
+      "commit": "927ed2b6e2b0e255b8c594bc612b34c6a0903932",
+      "computedHash": "718206159e81a0d84dc3777c977e2fb21e23d069a2550c100b431a2df4eb875b",
+      "skillPath": "skills/fingerprint-proxy-integration/SKILL.md",
+      "source": "fingerprintjs/skills",
+      "sourceType": "github"
+    },
+    "fingerprint-python": {
+      "commit": "927ed2b6e2b0e255b8c594bc612b34c6a0903932",
+      "computedHash": "4e594a00fd281880bbf70240559d0734bbb3c742b912001d939eeb2774a8e093",
+      "skillPath": "skills/fingerprint-python/SKILL.md",
+      "source": "fingerprintjs/skills",
+      "sourceType": "github"
+    },
+    "fingerprint-react": {
+      "commit": "927ed2b6e2b0e255b8c594bc612b34c6a0903932",
+      "computedHash": "e38c474c78031698b3d9107bc08b2b39b716a59d0ffb4d34eaccc5de1245fb9d",
+      "skillPath": "skills/fingerprint-react/SKILL.md",
+      "source": "fingerprintjs/skills",
+      "sourceType": "github"
+    },
+    "fingerprint-request-filtering": {
+      "commit": "927ed2b6e2b0e255b8c594bc612b34c6a0903932",
+      "computedHash": "8a394b4ac95af2897f5d3bb34e6387bf5e81a96beae2e90b711ba351ee90ffd3",
+      "skillPath": "skills/fingerprint-request-filtering/SKILL.md",
+      "source": "fingerprintjs/skills",
+      "sourceType": "github"
+    },
+    "fingerprint-rules-engine": {
+      "commit": "927ed2b6e2b0e255b8c594bc612b34c6a0903932",
+      "computedHash": "9e4725bde0042d1605dfb5b20452db59a774c048e8ae640b683ad56eeff326b4",
+      "skillPath": "skills/fingerprint-rules-engine/SKILL.md",
+      "source": "fingerprintjs/skills",
+      "sourceType": "github"
+    },
+    "fingerprint-signal-rules": {
+      "commit": "927ed2b6e2b0e255b8c594bc612b34c6a0903932",
+      "computedHash": "a7a0ef863875978e96725d0e192027428f58ceca572266147ebdf73f69c9bdd7",
+      "skillPath": "skills/fingerprint-signal-rules/SKILL.md",
+      "source": "fingerprintjs/skills",
+      "sourceType": "github"
+    },
+    "fingerprint-smart-signals": {
+      "commit": "927ed2b6e2b0e255b8c594bc612b34c6a0903932",
+      "computedHash": "6bb9d7a2514192cebd23f4f55aaaa12143b76b18085f84b324520cc148ac6ef3",
+      "skillPath": "skills/fingerprint-smart-signals/SKILL.md",
+      "source": "fingerprintjs/skills",
+      "sourceType": "github"
+    },
+    "fingerprint-svelte": {
+      "commit": "927ed2b6e2b0e255b8c594bc612b34c6a0903932",
+      "computedHash": "3124575efc6734850dd2393369e0403667b9fa2629522873b6f1bd7f1d9e244e",
+      "skillPath": "skills/fingerprint-svelte/SKILL.md",
+      "source": "fingerprintjs/skills",
+      "sourceType": "github"
+    },
+    "fingerprint-tagging": {
+      "commit": "927ed2b6e2b0e255b8c594bc612b34c6a0903932",
+      "computedHash": "6ab9e755a99dce8931b20a62b6968fdbd0ab7c4014ba1ad9cf017abb55188698",
+      "skillPath": "skills/fingerprint-tagging/SKILL.md",
+      "source": "fingerprintjs/skills",
+      "sourceType": "github"
+    },
+    "fingerprint-velocity-limits": {
+      "commit": "927ed2b6e2b0e255b8c594bc612b34c6a0903932",
+      "computedHash": "a8092329e71951616f926fb95497c310be7368fa8559d05a9fc8268a8b6febd2",
+      "skillPath": "skills/fingerprint-velocity-limits/SKILL.md",
+      "source": "fingerprintjs/skills",
+      "sourceType": "github"
+    },
+    "fingerprint-visitor-records": {
+      "commit": "927ed2b6e2b0e255b8c594bc612b34c6a0903932",
+      "computedHash": "1df38287c091be02f6bf6681272fc9aacc660a53b7e60ab8543f5f24dee63f13",
+      "skillPath": "skills/fingerprint-visitor-records/SKILL.md",
+      "source": "fingerprintjs/skills",
+      "sourceType": "github"
+    },
+    "fingerprint-vue": {
+      "commit": "927ed2b6e2b0e255b8c594bc612b34c6a0903932",
+      "computedHash": "5a3df8fffa3d70544ae9977b6ea860076ed5d86a7f807cc1d56aff21b156d3fb",
+      "skillPath": "skills/fingerprint-vue/SKILL.md",
+      "source": "fingerprintjs/skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}

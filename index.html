@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+<script>
+(function(){
+  function showErr(id,m){if(document.getElementById("err-"+id))return;var d=document.createElement("pre");d.id="err-"+id;d.style="position:fixed;inset:0;z-index:999999;background:#1a0000;color:#ff6b6b;padding:16px;font-size:13px;white-space:pre-wrap;overflow:auto;line-height:1.5;";d.textContent=m;document.documentElement.appendChild(d);}
+  function clearErr(id){var e=document.getElementById("err-"+id);if(e)e.remove();}
+  window.onerror=function(m,s,l,c,e){showErr("js","JS CRASH:\n"+m+"\n"+(s||"")+":"+l+":"+c+"\n"+(e&&e.stack||""));};
+  window.onunhandledrejection=function(r){var x=r&&r.reason;showErr("promise","PROMISE CRASH:\n"+(x&&x.stack||(x&&x.message?x.message:String(x))));};
+  // React can mount only after a slow first paint (cold cache / phone network /
+  // IndexedDB open+seed). Poll instead of a single 3s check, and auto-dismiss
+  // the warning the moment #root gets content, so it never false-fires.
+  var start=Date.now(),GRACE=20000,POLL=400;
+  var t=setInterval(function(){
+    var r=document.getElementById("root");
+    var has=r&&r.innerHTML.trim();
+    if(has){clearErr("empty");clearInterval(t);}
+    else if(Date.now()-start>=GRACE){showErr("empty","ROOT IS EMPTY: React never mounted after "+(GRACE/1000)+"s.");clearInterval(t);}
+  },POLL);
+})();
+</script>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/pwa-192x192.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+    <meta name="theme-color" content="#064e3b" />
+    <meta name="description" content="MS Trading Company - Biometric Fingerprint & Face ID Attendance + Payroll System" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="MS Attendance" />
+    <link rel="apple-touch-icon" href="/pwa-192x192.svg" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <title>MS Trading Company - Attendance & Payroll</title>
+    <link rel="manifest" href="/manifest.json" />
+  <meta name="theme-color" content="#064e3b" />
+</head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

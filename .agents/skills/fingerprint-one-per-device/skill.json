@@ -1,0 +1,46 @@
+{
+  "id": "fingerprint-one-per-device",
+  "title": "Fingerprint — One per device (coupon, bonus, signup, survey)",
+  "role": "use-case",
+  "category": "use-case",
+  "frameworks": [],
+  "packages": [],
+  "envVars": ["FINGERPRINT_SECRET_API_KEY", "FINGERPRINT_REGION"],
+  "useCases": [
+    {
+      "id": "coupon-abuse",
+      "title": "Coupon Abuse",
+      "group": "Grow your revenue",
+      "summary": "Prevent repeated or automated coupon redemption.",
+      "requires": ["fingerprint-protect-action"]
+    },
+    {
+      "id": "new-account-fraud",
+      "title": "New Account Fraud",
+      "group": "Grow your revenue",
+      "summary": "Block repeat signups and trial abuse.",
+      "requires": ["fingerprint-protect-action"]
+    },
+    {
+      "id": "bonus-abuse",
+      "title": "Bonus Abuse",
+      "group": "Grow your revenue",
+      "summary": "Limit welcome bonuses to one per player.",
+      "requires": ["fingerprint-protect-action"]
+    },
+    {
+      "id": "ai-token-abuse",
+      "title": "AI Token Abuse",
+      "group": "Grow your revenue",
+      "summary": "Limit free AI credits to one grant per device.",
+      "requires": ["fingerprint-protect-action"]
+    },
+    {
+      "id": "survey-fraud",
+      "title": "Survey Fraud",
+      "group": "Grow your revenue",
+      "summary": "Prevent survey fraud and abuse.",
+      "requires": ["fingerprint-protect-action"]
+    }
+  ]
+}
