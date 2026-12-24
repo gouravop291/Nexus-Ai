@@ -1,0 +1,30 @@
+{
+  "mode": "meme",
+  "topic": "कैस्पर के क्रेटर में समय की रेत",
+  "hook": "कैस्पर क्रेटर में रेत टपक रही है",
+  "narration_script": "सोना, कैस्पर क्रेटर देखेगा? चंद्रमा पर सबसे नुकसान होना नहीं है। वहाँ रेत टपक रही है। हर दस मिनट में थोड़ा-थोड़ा रेत खिसकती है और नीचे गिरती है। इसका मतलब है कि टाइम भी नहीं रूकता, वो बस सॉफ्टवेयर अपडेट होता जाता है। यानी अगर आप चंद्रमा पर कभी रेत घड़ी बनाएँगे, तो वो आपके पुराने फोन की बैटरी से भी जल्दी खत्म हो जाएगी। वही धीमापन और गुरुत्वाकर्षण का नशा, जो आपको सोने से नहीं रोकता। चंद्रमा कह रहा है, 'रुक कर देख, वक्त तेरा इंतज़ार नहीं कर रहा।' और अगर तुम अभी तक सोने में देर कर रहे हो, तो ये ब्रह्मांड की सबसे तंग तारीक है।",
+  "on_screen_lines": [
+    "कैस्पर क्रेटर में रेत टपक रही है",
+    "टाइम सॉफ्टवेयर अपडेट होता है",
+    "रेत घड़ी बनाओ, जल्दी खत्म होगी",
+    "चंद्रमा कह रहा है रुक कर देख",
+    "ब्रह्मांड की सबसे तंग तारीक",
+    "तुम्हारी नींद का भी अंत"
+  ],
+  "visual_prompt_or_style": "Start with a dark, high-contrast cinematic shot of the Cascrater on the moon with a subtle glitch effect. Use a warm, orange-yellow glow to represent the shifting sand/dust. Keep the motion minimal but rhythmic, like a slow-motion drip. End with a sudden cut to black and a white text overlay.",
+  "youtube_title": "कैस्पर क्रेटर और समय की रेत 🌙 #Shorts",
+  "youtube_description": "क्या आपने कभी सोचा है कि चंद्रमा पर समय कैसे गुजरता है? कैस्पर क्रेटर में हल्की टपकती रेत का असर और उसका हमारे daily life से जुड़ाव। यह वीडियो है उन सवालों के लिए जिन्हें अक्सर कोई सुनता नहीं। \n\nSubscribe for more space, science, and relatable universe memes.",
+  "tags": [
+    "moon meme",
+    "space fact",
+    "casper crater",
+    "time lapse",
+    "hindi shorts",
+    "dark humor",
+    "physics joke",
+    "relatable meme"
+  ],
+  "script_id": "1f75f6915148",
+  "generated_at": 1796889363.279686,
+  "source": "freellm:primary"
+}

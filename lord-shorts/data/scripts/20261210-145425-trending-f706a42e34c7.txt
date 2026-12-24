@@ -1,0 +1,40 @@
+MODE:    trending
+FORMAT:  mystery
+TOPIC:   क्या तुम अपने दिमाग में झूठ बोल रहे हो?
+
+HOOK (first 2-3s):  तुमने अभी-अभी झूठ बोल दिया, तुम्हारे दिमाग ने।
+
+NARRATION:
+  सोचो, आप किसी को बधाई देते हैं, सच में? दिमाग उसे याद रखने का भरता, और फिर अचानक उसे झूठ बता देता है। हम अपनी याददाश्त पर भरोसा करके इतिहास, न्याय, और रिश्ते तय करते हैं, लेकिन हर 3 सेकंड में दिमाग एक नया 'कहानी' बनाता है। यह सिर्फ अमनेसीया नहीं है, यह रिलॉशनशिप है। आप जितना ज्यादा बोलते हो, उतना ज़्यादा झूठ बोलते हो। तो अगली बार जब आपको अपने रिश्ते में सब कुछ ठीक लगे, याद रखना, आप जो सुना रहे हैं, वही सच नहीं है।
+
+ON-SCREEN LINES + SCENE METADATA:
+  1. तुमने अभी झूठ बोल दिया।   [cinematic_spotlight / zoom_in / sfx:boom]
+  2. तुम्हारे दिमाग ने, न कि तुमने।   [3d_parallax / tilt_3d / sfx:whoosh]
+  3. दिमाग याद को 'सजाता' है।   [data_motion / punch_pop / sfx:pop]
+  4. हर 3 सेकंड नई कहानी।   [kinetic_type / pan_left_right / sfx:riser]
+  5. न्याय और रिश्ते यहीं टूटते हैं।   [cinematic_spotlight / orbit_drift / sfx:whoosh]
+  6. सब ठीक लग रहा है, क्या?   [3d_parallax / tilt_3d / sfx:riser]
+  7. नहीं, यही झूठ है।   [kinetic_type / punch_pop / sfx:pop]
+  8. अभी सुना? वो सच नहीं।   [2d_comic / punch_pop / sfx:boom]
+
+VISUAL THEMES (per scene):
+  1. deep indigo gradient, glowing brain silhouette, single spotlight
+  2. neon purple and black, digital memory nodes, cracked glass motif
+  3. bright cyan and white, scrolling timeline, glitch effect, clock face
+  4. electric yellow and black, fragmented text, fast motion blur
+  5. dark red and grey, scales of balance, broken chain links
+  6. warm orange and dark, two figures in shadow, subtle question mark
+  7. sudden bright white, fractured mirror, reflective glass shards
+  8. high contrast black, floating text, sharp digital glitch
+
+VISUAL DIRECTION:
+  A moody, high-contrast aesthetic blending cinematic spotlights with sharp 3D digital parallax. The background should shift from deep indigo to bright white at the reveal, utilizing glitch textures and fractured mirror motifs. Typography must be bold, kinetic, and punchy, reacting dynamically to the voiceover.
+
+YOUTUBE TITLE: तुम्हारे दिमाग ने अब सच बोलना बंद कर दिया #Shorts
+
+YOUTUBE DESCRIPTION:
+  क्या तुम्हें भी लगता है कि आपका दिमाग तुम्हें सच बता रहा है? इस शॉर्ट में जानिए कैसे हर 3 सेकंड में एक नया झूठ बनता है जो हमारे रिश्तों और फैसलों को बदल देता है।
+
+#Shorts #Mystery #MindGames
+
+TAGS: mystery, hindi, psychology, brain, facts, truth, shorts, viral

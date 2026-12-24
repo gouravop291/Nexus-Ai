@@ -1,0 +1,73 @@
+{
+  "mode": "trending",
+  "topic": "क्या तुम अपने दिमाग में झूठ बोल रहे हो?",
+  "hook": "तुमने अभी-अभी झूठ बोल दिया, तुम्हारे दिमाग ने।",
+  "narration_script": "सोचो, आप किसी को बधाई देते हैं, सच में? दिमाग उसे याद रखने का भरता, और फिर अचानक उसे झूठ बता देता है। हम अपनी याददाश्त पर भरोसा करके इतिहास, न्याय, और रिश्ते तय करते हैं, लेकिन हर 3 सेकंड में दिमाग एक नया 'कहानी' बनाता है। यह सिर्फ अमनेसीया नहीं है, यह रिलॉशनशिप है। आप जितना ज्यादा बोलते हो, उतना ज़्यादा झूठ बोलते हो। तो अगली बार जब आपको अपने रिश्ते में सब कुछ ठीक लगे, याद रखना, आप जो सुना रहे हैं, वही सच नहीं है।",
+  "on_screen_lines": [
+    "तुमने अभी झूठ बोल दिया।",
+    "तुम्हारे दिमाग ने, न कि तुमने।",
+    "दिमाग याद को 'सजाता' है।",
+    "हर 3 सेकंड नई कहानी।",
+    "न्याय और रिश्ते यहीं टूटते हैं।",
+    "सब ठीक लग रहा है, क्या?",
+    "नहीं, यही झूठ है।",
+    "अभी सुना? वो सच नहीं।"
+  ],
+  "visual_prompt_or_style": "A moody, high-contrast aesthetic blending cinematic spotlights with sharp 3D digital parallax. The background should shift from deep indigo to bright white at the reveal, utilizing glitch textures and fractured mirror motifs. Typography must be bold, kinetic, and punchy, reacting dynamically to the voiceover.",
+  "youtube_title": "तुम्हारे दिमाग ने अब सच बोलना बंद कर दिया #Shorts",
+  "youtube_description": "क्या तुम्हें भी लगता है कि आपका दिमाग तुम्हें सच बता रहा है? इस शॉर्ट में जानिए कैसे हर 3 सेकंड में एक नया झूठ बनता है जो हमारे रिश्तों और फैसलों को बदल देता है।\n\n#Shorts #Mystery #MindGames",
+  "tags": [
+    "mystery",
+    "hindi",
+    "psychology",
+    "brain",
+    "facts",
+    "truth",
+    "shorts",
+    "viral"
+  ],
+  "format_type": "mystery",
+  "anim_style": [
+    "cinematic_spotlight",
+    "3d_parallax",
+    "data_motion",
+    "kinetic_type",
+    "cinematic_spotlight",
+    "3d_parallax",
+    "kinetic_type",
+    "2d_comic"
+  ],
+  "motion": [
+    "zoom_in",
+    "tilt_3d",
+    "punch_pop",
+    "pan_left_right",
+    "orbit_drift",
+    "tilt_3d",
+    "punch_pop",
+    "punch_pop"
+  ],
+  "sfx": [
+    "boom",
+    "whoosh",
+    "pop",
+    "riser",
+    "whoosh",
+    "riser",
+    "pop",
+    "boom"
+  ],
+  "visual_theme": [
+    "deep indigo gradient, glowing brain silhouette, single spotlight",
+    "neon purple and black, digital memory nodes, cracked glass motif",
+    "bright cyan and white, scrolling timeline, glitch effect, clock face",
+    "electric yellow and black, fragmented text, fast motion blur",
+    "dark red and grey, scales of balance, broken chain links",
+    "warm orange and dark, two figures in shadow, subtle question mark",
+    "sudden bright white, fractured mirror, reflective glass shards",
+    "high contrast black, floating text, sharp digital glitch"
+  ],
+  "script_id": "f706a42e34c7",
+  "generated_at": 1796894665.687428,
+  "source": "freellm:primary"
+}

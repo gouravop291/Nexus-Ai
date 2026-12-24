@@ -1,0 +1,38 @@
+MODE:    mythology
+FORMAT:  mythology
+TOPIC:   अजूनिया का वचन और महाभारत का असली कारण
+
+HOOK (first 2-3s):  भारत के युद्ध का असली कारण एक ही बात थी।
+
+NARRATION:
+  सब को लगता था कि महाभारत धर्म और अधर्म का युद्ध था। पर वास्तविकता एक और थी। यह युद्ध एक काले पशु के कारण शुरू हुआ था। कौशाम्बरी के राजा द्रौहादश ने एक काले पशु को बलि देना चाहा। परंतु उसने इसका वचन दिया था कि वह इसकी रक्षा करेगा। जब उसे याद आया, तो उन्होंने यह पशु रक्षक को दिये जाने का आदेश दिया। यह पशु आध्यात्मिक रूप से अजूनिया था। जब उसने अपने राजा को मारा, तो युद्ध की जल जलने लगी। इस एक छोटी-सी गलती ने ही महाभारत को जन्म दिया।
+
+ON-SCREEN LINES + SCENE METADATA:
+  1. सब सोचते हैं धर्म का युद्ध   [kinetic_type / zoom_in / sfx:riser]
+  2. पर असल में था एक और कारण   [3d_parallax / pan_left_right / sfx:whoosh]
+  3. एक काला पशु, एक सादा वादा   [2d_comic / tilt_3d / sfx:pop]
+  4. राजा ने अपनी बात तोड़ी   [cinematic_spotlight / punch_pop / sfx:boom]
+  5. पशु वास्तव में था अजूनिया   [2d_comic / orbit_drift / sfx:whoosh]
+  6. एक छोटी गलती ने सब बदल दिया   [3d_parallax / zoom_in / sfx:boom]
+  7. यह था असली सच   [kinetic_type / punch_pop / sfx:none]
+
+VISUAL THEMES (per scene):
+  1. dark gold gradient, floating text particles, ancient Sanskrit letters fading in
+  2. deep purple shadowy background, silhouette of a battlefield, mysterious silhouette of a black bull
+  3. rich dark brown and gold, 2d comic style of a king holding a black bull, glowing oath symbol
+  4. spotlight on a king's face, dramatic shadows, shattered oath symbol cracking
+  5. dark mystical forest, glowing ethereal blue bull with auras, mystical aura around the animal
+  6. explosive red and orange explosion, chaos spreading outward, war drums visual effect
+  7. clean black background with stark white bold text, minimalist typography
+
+VISUAL DIRECTION:
+  The background should feature a blend of ancient stone textures and smoky mystical auras. Use high-contrast lighting to emphasize the dramatic shifts between the calm promise and the violent consequence. Keep the color palette rich in earth tones, deep purples, and fiery oranges to reflect the mythic weight.
+
+YOUTUBE TITLE: महाभारत का असली रहस्य: अजूनिया का वचन #Shorts
+
+YOUTUBE DESCRIPTION:
+  क्या महाभारत केवल धर्म और अधर्म का युद्ध था? यह वीडियो एक अनसुना कहानी सुनाने का काम करता है, जिसमें एक काले पशु और एक टूटे हुए वचन ने इतिहास को बदल दिया।
+
+यह एक रीटेलिंग है और इसे आदर से प्रस्तुत किया गया है।
+
+TAGS: mythology, mahabharata, ajuniya, indianhistory, legend, story, hindumythology, history

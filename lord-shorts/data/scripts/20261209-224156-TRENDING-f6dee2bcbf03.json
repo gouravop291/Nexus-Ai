@@ -1,0 +1,36 @@
+{
+  "mode": "TRENDING",
+  "topic": "the physics of a perfect coin flip",
+  "hook": "Your coin flip was rigged before you even threw it.",
+  "narration_script": "People think heads or tails is fifty-fifty. It’s not. The physics of a flip actually favor the starting side. Spin the coin high, and it stays in the air longer, reducing the chance it flips over. That means if you start with heads up, heads wins about fifty-one percent of the time. The moment it stops rotating, it settles on the same face it began with. Your brain tells you it’s random. The math says it’s biased. Next time you bet on a flip, check the start. If it begins with heads, call heads. The universe keeps a small score, and it’s always in favor of the original position.",
+  "on_screen_lines": [
+    "Your flip was rigged.",
+    "It’s not fifty-fifty.",
+    "Physics favors the start.",
+    "Spin it higher.",
+    "It stays put longer.",
+    "Heads wins more often.",
+    "Stop the rotation.",
+    "It lands on start.",
+    "Call heads next time.",
+    "The universe keeps score."
+  ],
+  "visual_prompt_or_style": "High-speed macro photography of a silver coin spinning in slow motion against a stark black void. Neon grid lines overlay the background to emphasize angular momentum vectors. The lighting is sharp and clinical, focusing on the metallic sheen and the precise moment of stability.",
+  "youtube_title": "The Coin Flip Lie You Haven't Noticed Yet #Shorts",
+  "youtube_description": "We assume coin flips are random, but physics says otherwise. The starting position dictates the outcome more than you think. Learn the secret to winning the bet before you even throw it.\n\n#Shorts #Physics #CoinFlip #Facts #Science #Randomness #Winning #Tricks #Math #Viral",
+  "tags": [
+    "coin flip",
+    "physics",
+    "probability",
+    "viral science",
+    "facts",
+    "randomness",
+    "math tricks",
+    "shorts",
+    "life hack",
+    "science experiment"
+  ],
+  "script_id": "f6dee2bcbf03",
+  "generated_at": 1796836316.2152028,
+  "source": "freellm:primary"
+}

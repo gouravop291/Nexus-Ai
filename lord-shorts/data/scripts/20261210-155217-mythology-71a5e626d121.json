@@ -1,0 +1,68 @@
+{
+  "mode": "mythology",
+  "topic": "अजूनिया का वचन और महाभारत का असली कारण",
+  "hook": "भारत के युद्ध का असली कारण एक ही बात थी।",
+  "narration_script": "सब को लगता था कि महाभारत धर्म और अधर्म का युद्ध था। पर वास्तविकता एक और थी। यह युद्ध एक काले पशु के कारण शुरू हुआ था। कौशाम्बरी के राजा द्रौहादश ने एक काले पशु को बलि देना चाहा। परंतु उसने इसका वचन दिया था कि वह इसकी रक्षा करेगा। जब उसे याद आया, तो उन्होंने यह पशु रक्षक को दिये जाने का आदेश दिया। यह पशु आध्यात्मिक रूप से अजूनिया था। जब उसने अपने राजा को मारा, तो युद्ध की जल जलने लगी। इस एक छोटी-सी गलती ने ही महाभारत को जन्म दिया।",
+  "on_screen_lines": [
+    "सब सोचते हैं धर्म का युद्ध",
+    "पर असल में था एक और कारण",
+    "एक काला पशु, एक सादा वादा",
+    "राजा ने अपनी बात तोड़ी",
+    "पशु वास्तव में था अजूनिया",
+    "एक छोटी गलती ने सब बदल दिया",
+    "यह था असली सच"
+  ],
+  "visual_prompt_or_style": "The background should feature a blend of ancient stone textures and smoky mystical auras. Use high-contrast lighting to emphasize the dramatic shifts between the calm promise and the violent consequence. Keep the color palette rich in earth tones, deep purples, and fiery oranges to reflect the mythic weight.",
+  "youtube_title": "महाभारत का असली रहस्य: अजूनिया का वचन #Shorts",
+  "youtube_description": "क्या महाभारत केवल धर्म और अधर्म का युद्ध था? यह वीडियो एक अनसुना कहानी सुनाने का काम करता है, जिसमें एक काले पशु और एक टूटे हुए वचन ने इतिहास को बदल दिया।\n\nयह एक रीटेलिंग है और इसे आदर से प्रस्तुत किया गया है।",
+  "tags": [
+    "mythology",
+    "mahabharata",
+    "ajuniya",
+    "indianhistory",
+    "legend",
+    "story",
+    "hindumythology",
+    "history"
+  ],
+  "format_type": "mythology",
+  "anim_style": [
+    "kinetic_type",
+    "3d_parallax",
+    "2d_comic",
+    "cinematic_spotlight",
+    "2d_comic",
+    "3d_parallax",
+    "kinetic_type"
+  ],
+  "motion": [
+    "zoom_in",
+    "pan_left_right",
+    "tilt_3d",
+    "punch_pop",
+    "orbit_drift",
+    "zoom_in",
+    "punch_pop"
+  ],
+  "sfx": [
+    "riser",
+    "whoosh",
+    "pop",
+    "boom",
+    "whoosh",
+    "boom",
+    "none"
+  ],
+  "visual_theme": [
+    "dark gold gradient, floating text particles, ancient Sanskrit letters fading in",
+    "deep purple shadowy background, silhouette of a battlefield, mysterious silhouette of a black bull",
+    "rich dark brown and gold, 2d comic style of a king holding a black bull, glowing oath symbol",
+    "spotlight on a king's face, dramatic shadows, shattered oath symbol cracking",
+    "dark mystical forest, glowing ethereal blue bull with auras, mystical aura around the animal",
+    "explosive red and orange explosion, chaos spreading outward, war drums visual effect",
+    "clean black background with stark white bold text, minimalist typography"
+  ],
+  "script_id": "71a5e626d121",
+  "generated_at": 1796898137.4192367,
+  "source": "freellm:primary"
+}

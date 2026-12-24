@@ -1,0 +1,37 @@
+# --- Secrets / local config -------------------------------------------------
+.env
+client_secret*.json
+token*.json
+*_secret.json
+*.token
+
+# --- Python -----------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+.mypy_cache/
+.pytest_cache/
+
+# --- Rendered media (large binaries) ---------------------------------------
+# Kept out of git by default. To track a specific artifact, add a negation
+# rule below (e.g. `!output/keep-<name>.mp4`).
+output/**/*.mp4
+output/**/*.wav
+output/**/*.mp3
+!output/.gitkeep
+
+# --- Temporary pipeline artifacts -------------------------------------------
+data/tmp/
+data/frames/
+data/audio/
+*.tmp
+*~
+.DS_Store
+
+# --- Logs & history can be committed if desired; untracked temp logs here ---
+data/pipeline.log

@@ -1,0 +1,15 @@
+{
+  "// Note": "This is your Vercel config file. For more information see the global configuration documentation.",
+  "// Docs": "https://vercel.com/docs/projects/project-configuration/global-configuration#config.json",
+  "currentTeam": "team_AFASE7eoXEpLFPsAnMSa3qAh",
+  "usedBefore": true,
+  "loginWelcomeSeen": true,
+  "loginIntroductionSeen": true,
+  "mfaReminderCheckedAt": 1797754676664,
+  "cachedTeamSlugs": {
+    "team_AFASE7eoXEpLFPsAnMSa3qAh": {
+      "slug": "gouravop291-7489s-projects",
+      "savedAt": 1797015803837
+    }
+  }
+}

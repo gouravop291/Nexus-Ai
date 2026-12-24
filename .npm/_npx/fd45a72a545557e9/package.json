@@ -1,0 +1,10 @@
+{
+  "dependencies": {
+    "tsx": "^4.23.15"
+  },
+  "_npx": {
+    "packages": [
+      "tsx"
+    ]
+  }
+}

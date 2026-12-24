@@ -1,0 +1,40 @@
+{
+  "topic": "22 घंटे की याद + 5G का last seen",
+  "hook": "वैज्ञानिकों ने पाया है — आपकी आधी बात 22 घंटे में हवा हो जाती है।",
+  "narration_script": "वैज्ञानिकों ने पाया है — 22 घंटे बाद, नई यादों का आधा भाग दिमाग से हट जाता है। यानी 'मैं कल बात करूँगा' वाला इंसान सच में भूल चुका है। और सबसे अच्छी बात? कम से कम 5G नेटवर्क रिचार्ज हो जाता है — वही इंसान कभी नहीं।",
+  "on_screen_lines": [
+    "22 घंटे बाद...",
+    "आधी यादें ही बचती हैं",
+    "'कल बात करूँगा' वाला?",
+    "वो सच में भूल चुका है",
+    "कम से कम नेटवर्क रिचार्ज होता है",
+    "वही इंसान — कभी नहीं"
+  ],
+  "on_screen_lines_hinglish": [
+    "22 ghante baad...",
+    "aadhi yaadein hi bachti hain",
+    "'kal baat karunga' wala?",
+    "wo sach mein bhool chuka hai",
+    "kam se kam network recharge hota hai",
+    "wah insaan — kabhi nahi"
+  ],
+  "cta": "अपने 5G की story comment में daalo",
+  "youtube_title": "Fact जो दिल पे जलेगा 💔 #Shorts",
+  "youtube_description": "22 घंटे में आधी यादें घुट जाती हैं — नेटवर्क से बेहतर इंसान मिलना मुश्किल है।\n\nशैक्षणिक व्यंग्य है, कोई network nahi kamaaya gaya.\n\n#Shorts #Meme #Relatable #ScienceFact",
+  "hashtags": [
+    "#Shorts",
+    "#Meme",
+    "#Relatable",
+    "#ScienceFacts",
+    "#LastSeen",
+    "#5G",
+    "#Funny"
+  ],
+  "mode": "meme",
+  "target_duration": 20,
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "-10%",
+  "source": "fallback:meme",
+  "script_id": "2a777613468c",
+  "generated_at": 1797135247.9454734
+}

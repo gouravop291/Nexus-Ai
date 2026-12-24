@@ -1,0 +1,17 @@
+# Core pipeline dependencies
+python-dotenv>=1.0.0
+requests>=2.31.0
+pillow>=10.0.0
+gTTS>=2.5.0
+
+# Google Cloud / YouTube Data API v3 upload dependencies
+google-auth>=2.27.0
+google-auth-oauthlib>=1.2.0
+google-auth-httplib2>=0.2.0
+google-api-python-client>=2.115.0
+
+# Optional high-level video editor. The video_maker module renders
+# via Pillow + ffmpeg directly, which is faster and lighter on Termux/Android.
+# moviepy is used if installed; otherwise the pure-ffmpeg path is taken.
+# moviepy>=1.0.3
+# numpy>=1.24.0

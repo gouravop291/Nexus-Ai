@@ -1,0 +1,29 @@
+{
+  "mode": "mythology",
+  "topic": "गणेश का चक्र: जब दूरवासी ने आसमान छेड़ा और ब्रह्मा का चक्र खोला",
+  "hook": "एक चक्र का इस्तेमाल करो, सारी दुनिया बदल जाती है।",
+  "narration_script": "ब्रह्मा ने गणेश का चक्र छुपा लिया था। जब गणेश ने उसकी बसत छुपी देखी, तो उन्होंने उसे अपने चक्र से खोला। इसी एक गति ने ब्रह्मा को झुका दिया। कहते हैं, जब सृजन के मूल को छुपाया जाता है, तो उसकी गति ही उसे लौटाती है। तुम भी अपने जीवन में कभी ऐसा करके देखो।",
+  "on_screen_lines": [
+    "ब्रह्मा ने चक्र छुपा लिया",
+    "गणेश ने उसे खोला",
+    "सृजन की गति लौटी",
+    "दुनिया बदल गई",
+    "आप भी करके देखो"
+  ],
+  "visual_prompt_or_style": "Dark, cosmic background with swirling galaxies and golden light trails. The Dharma Chakra rotates with intense, glowing energy, leaving a visible path that splits the screen. The visual should feel heavy and mythological.",
+  "youtube_title": "गणेश का चक्र और ब्रह्मा की गति #Shorts",
+  "youtube_description": "एक छोटा सा चक्र, एक बड़ा सच। गणेश और ब्रह्मा की कहानी से पता चलता है कि कैसे सृजन की गति हमेशा लौटती है।\n\nयह एक पुनर्स्थापित मिथक है। #Shorts",
+  "tags": [
+    "ganesh",
+    "brahma",
+    "dhamma",
+    "mythology",
+    "chakra",
+    "shorts",
+    "hindu",
+    "creation"
+  ],
+  "script_id": "8522d107c571",
+  "generated_at": 1796888736.5243309,
+  "source": "freellm:primary"
+}

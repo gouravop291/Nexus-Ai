@@ -1,0 +1,48 @@
+{
+  "topic": "कर्ण — सच का शत्रु नहीं, अहंकार का शिकार",
+  "hook": "ऐसा वीर जिसकी माँ सोने जैसी थी, पर उसे उसने ही छोड़ा।",
+  "narration_script": "एक वीर था जिसकी माँ सोने जैसी थी, नाम था कर्ण। उसे छोड़ दिया गया, पर उसने कभी अपना हृदय नहीं छोड़ा। कृष्ण ने दौलत दी, द्रोण ने गुरुत्व दिया — पर कवच-कुंडल का दान उससे नहीं छूटा। कुरुक्षेत्र में जब सत्य का इज़हार हुआ — 'मेरी माँ साधारण थी, मैं कुल में कहीं नहीं हूँ' — उसने अपना अहंकार धरती पर रख दिया। और अंत में? स्वर्ग का सिंहासन नहीं, धरती का एक मोती — अपनी माँ को वापस। कर्ण को नहीं जानना, इतिहास अधूरा है।",
+  "on_screen_lines": [
+    "इस वीर की माँ सोने जैसी थी",
+    "उसे छोड़ दिया गया",
+    "पर हृदय कभी नहीं छोड़ा",
+    "दौलत मिली, गुरुत्व मिला",
+    "पर कवच-कुंडल का दान नहीं छूटा",
+    "'मैं कुल में कहीं नहीं हूँ'",
+    "अहंकार धरती पर रख दिया",
+    "अंत में माँ के पाँव पड़े",
+    "कर्ण = सच्चा वीर",
+    "Comment में 'Jai Karna' zaroor likhein"
+  ],
+  "on_screen_lines_hinglish": [
+    "Is veer ki maa sone jaisi thi",
+    "use chhod diya gaya",
+    "par hriday kabhi nahi chhoda",
+    "daulat mili, gurutva mila",
+    "par kachch-kundal ka daan nahi chhoota",
+    "'mujhe kul mein kahin nahi hoon'",
+    "ahankaar dharti par rakh diya",
+    "ant mein maa ke paan pade",
+    "Karna = sachcha veer",
+    "Comment mein 'Jai Karna' likhein"
+  ],
+  "cta": "Comment में 'Jai Karna' zaroor likhein",
+  "youtube_title": "कर्ण का वो इज़हार जो आज भी सुनाता है #Shorts",
+  "youtube_description": "वो वीर जिसने सच को अहंकार से ऊपर रखा — कर्ण की कहानी।\n\nयह एक कथा-पुनर्व्यन्याय है।\n\n#Shorts #Karna #Mahabharata #Mythology",
+  "hashtags": [
+    "#Shorts",
+    "#Karna",
+    "#Mahabharata",
+    "#Mythology",
+    "#KarnaStory",
+    "#HinduMythology",
+    "#JaiKarna"
+  ],
+  "mode": "myth",
+  "target_duration": 40,
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+0%",
+  "source": "fallback:myth",
+  "script_id": "8e929b116b5e",
+  "generated_at": 1797136044.2499185
+}

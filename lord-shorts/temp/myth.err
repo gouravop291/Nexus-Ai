@@ -1,0 +1,5 @@
+[script_writer] LLM attempt 1 failed: Expecting value: line 35 column 5 (char 1828)
+[script_writer] too short (71 words, need 85-105); retrying.
+[script_writer] too long (158 words, need 85-105) — cut it down to fit 85-105 words; the twist must still land in the final two lines; retrying.
+[script_writer] Using offline template (requirements not met after 3 LLM attempts)
+[script_writer] Saved offline template -> /data/data/com.termux/files/home/lord-shorts/data/shorts/20261213-095724-myth-8e929b116b5e.json
