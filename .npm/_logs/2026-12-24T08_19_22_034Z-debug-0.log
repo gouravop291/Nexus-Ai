@@ -834,3 +834,22 @@
 73 http fetch GET 200 https://registry.npmjs.org/@firebase%2ffirestore-compat 1001ms (cache revalidated)
 74 silly packumentCache corgi:https://registry.npmjs.org/@firebase%2ffirestore-compat set size:2527410 disposed:false
 75 silly packumentCache corgi:https://registry.npmjs.org/@firebase%2fstorage-compat cache-miss
+76 http fetch GET 200 https://registry.npmjs.org/@firebase%2fstorage-compat 52825ms (cache updated)
+77 silly packumentCache corgi:https://registry.npmjs.org/@firebase%2fstorage-compat set size:undefined disposed:false
+78 silly packumentCache corgi:https://registry.npmjs.org/@firebase%2ffunctions-compat cache-miss
+79 http fetch GET 200 https://registry.npmjs.org/@firebase%2ffunctions-compat 70359ms (cache updated)
+80 silly packumentCache corgi:https://registry.npmjs.org/@firebase%2ffunctions-compat set size:undefined disposed:false
+81 silly packumentCache corgi:https://registry.npmjs.org/@typescript-eslint%2feslint-plugin cache-miss
+82 http fetch GET 200 https://registry.npmjs.org/@typescript-eslint%2feslint-plugin 2991ms (cache updated)
+83 silly packumentCache corgi:https://registry.npmjs.org/@typescript-eslint%2feslint-plugin set size:undefined disposed:false
+84 warn install-scripts 2 packages had install scripts blocked because they are not covered by allowScripts:
+84 warn install-scripts   esbuild@0.21.5 (postinstall: node install.js)
+84 warn install-scripts   protobufjs@7.6.6 (postinstall: node scripts/postinstall)
+84 warn install-scripts
+84 warn install-scripts Run `npm install-scripts ls` to review, or `npm install-scripts approve <pkg>` to allow.
+85 verbose cwd /data/data/com.termux/files/home
+86 verbose os Linux 5.4.242-32179049-abG990EXXSOHZH4
+87 verbose node v26.15.1
+88 verbose npm  v12.2.3
+89 verbose exit 0
+90 info ok
